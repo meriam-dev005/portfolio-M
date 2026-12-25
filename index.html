@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IGUERRAJ Meriam – Portfolio | Génie Digital et IA en Santé</title>
+  <meta name="description" content="Portfolio de IGUERRAJ Meriam, Expert Junior en Génie Digital et IA en Santé : compétences, parcours, stages, projets et contact.">
+  <meta name="author" content="IGUERRAJ Meriam">
+  <meta name="theme-color" content="#121a15">
+  <meta property="og:title" content="IGUERRAJ Meriam – Portfolio">
+  <meta property="og:description" content="Expert Junior en Génie Digital et IA en Santé.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23394C40'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' font-family='Georgia,serif' font-style='italic' fill='%23A66F68'%3EM%3C/text%3E%3C/svg%3E">
+
+  <!-- Choix du thème avant l'affichage (évite un flash) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        document.documentElement.dataset.theme = saved === "light" ? "light" : "dark";
+      } catch (e) { document.documentElement.dataset.theme = "dark"; }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Écran d'accueil animé (100 % CSS : disparaît tout seul) -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__mark">M<i>I</i></span>
+      <span class="loader__line"></span>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="#accueil" aria-label="Retour à l'accueil">
+        <span class="logo__mark">MI</span>
+        <span class="logo__text">IGUERRAJ Meriam</span>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#accueil" data-link>Accueil</a></li>
+          <li><a href="#apropos" data-link>À propos</a></li>
+          <li><a href="#competences" data-link>Compétences</a></li>
+          <li><a href="#parcours" data-link>Parcours</a></li>
+          <li><a href="#projets" data-link>Projets</a></li>
+          <li><a href="#plus" data-link>En plus</a></li>
+          <li><a href="#contact" data-link class="menu__cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__tools">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Passer en mode clair">
+          <svg class="icon-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
+          <svg class="icon-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z"/></svg>
+        </button>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ============ PAGE DE GARDE ============ -->
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <span class="grain"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow reveal">Bienvenue dans mon univers digital</p>
+
+          <h1 id="hero-title">
+            <span class="visually-hidden">IGUERRAJ MERIAM – Portfolio</span>
+            <span class="name" aria-hidden="true" data-split>IGUERRAJ MERIAM</span>
+            <span class="folio reveal" aria-hidden="true" data-delay="450">Portfolio</span>
+          </h1>
+
+          <div class="flourish reveal" data-delay="600" aria-hidden="true"><i></i><b></b><i></i></div>
+
+          <p class="hero__title reveal" data-delay="700">Experte Junior en Génie Digital et IA en Santé</p>
+
+          <p class="hero__typing reveal" data-delay="850">
+            Je conçois des solutions en <span class="typed" id="typed">Génie Digital</span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <div class="hero__actions reveal" data-delay="1000">
+            <a class="btn btn--primary" href="#apropos">
+              Découvrir mon portfolio
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">Me contacter</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" data-delay="300">
+          <div class="sphere" id="sphere-wrap">
+            <canvas id="sphere" role="img" aria-label="Sphère 3D animée, composée de milliers de points lumineux reliés par des lignes, qui bat comme un cœur : symbole des données de santé et de l'intelligence artificielle"></canvas>
+            <span class="tag tag--1" aria-hidden="true">Données</span>
+            <span class="tag tag--2" aria-hidden="true">Intelligence artificielle</span>
+            <span class="tag tag--3" aria-hidden="true">Santé connectée</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#apropos" aria-label="Défiler vers la suite">
+        <span class="scroll-hint__dot"></span>
+      </a>
+    </section>
+
+    <!-- ============ BANDEAU ============ -->
+    <section class="marquee" aria-label="Domaines et technologies">
+      <ul class="marquee__track" id="marquee">
+        <li>Intelligence Artificielle</li>
+        <li>Machine Learning</li>
+        <li>Python</li>
+        <li>Data Science</li>
+        <li>Santé numérique</li>
+        <li>SQL</li>
+        <li>Développement web</li>
+        <li>Imagerie médicale</li>
+      </ul>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="section" id="apropos" aria-labelledby="t-apropos">
+      <div class="container about">
+        <div class="visual about__visual reveal" role="img" aria-label="Illustration animée : le monogramme MI de Meriam Iguerraj et un battement de cœur">
+          <svg class="visual__ring" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+            <circle cx="100" cy="100" r="92" stroke="currentColor" stroke-width="1" stroke-dasharray="2 9" stroke-linecap="round"/>
+            <circle cx="100" cy="100" r="74" stroke="currentColor" stroke-width="1" opacity=".6"/>
+          </svg>
+          <span class="spark spark--1" aria-hidden="true"></span>
+          <span class="spark spark--2" aria-hidden="true"></span>
+          <span class="spark spark--3" aria-hidden="true"></span>
+          <span class="spark spark--4" aria-hidden="true"></span>
+          <span class="visual__mono" aria-hidden="true">M<i>I</i></span>
+          <svg class="visual__ecg" viewBox="0 0 400 80" fill="none" aria-hidden="true">
+            <path class="ecg" pathLength="100" d="M10 42 H130 L150 42 L168 10 L192 72 L214 24 L230 42 H390"/>
+          </svg>
+          <span class="visual__label" aria-hidden="true">Ingénierie · IA · Santé</span>
+        </div>
+
+        <div class="about__text">
+          <p class="kicker reveal">01 — À propos</p>
+          <h2 class="section-title reveal" id="t-apropos" data-delay="100">À propos <span class="accent">de moi</span></h2>
+          <p class="reveal" data-delay="200">Je suis Experte Junior en Génie Digital et Intelligence Artificielle appliquée à la santé. Mon parcours me permet de développer une double compétence : une compréhension des enjeux du secteur de la santé et une maîtrise progressive des technologies digitales et de l'intelligence artificielle.</p>
+          <p class="reveal" data-delay="300">Mon objectif est de mettre mes compétences au service de projets innovants, de contribuer à la transformation digitale du secteur de la santé et de développer une vision à la fois technique et stratégique.</p>
+
+          <dl class="facts reveal" data-delay="400">
+            <div><dt>Nom</dt><dd>IGUERRAJ Meriam</dd></div>
+            <div><dt>Spécialité</dt><dd>Génie Digital &amp; IA en Santé</dd></div>
+            <div><dt>Localisation</dt><dd>Mohammedia, Maroc</dd></div>
+            <div><dt>Disponibilité</dt><dd>Stage / Alternance</dd></div>
+          </dl>
+
+          <div class="about__actions reveal" data-delay="500">
+            <a class="btn btn--primary" href="cv.pdf" download>Télécharger mon CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section class="section section--alt" id="competences" aria-labelledby="t-competences">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker reveal">02 — Compétences</p>
+          <h2 class="section-title reveal" id="t-competences" data-delay="100">Mes <span class="accent">compétences</span></h2>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card skill-card reveal" data-delay="0">
+            <h3 class="card__title">IA &amp; Data</h3>
+            <ul class="chips">
+              <li>Machine Learning</li>
+              <li>technique d'IA</li><li>IA médicale</li>
+            </ul>
+          </article>
+          <article class="card skill-card reveal" data-delay="120">
+            <h3 class="card__title">Développement</h3>
+            <ul class="chips">
+              <li>HTML / CSS</li><li>JavaScript</li><li>SQL</li>
+              <li>Bases de données</li><li>Applications web</li>
+            </ul>
+          </article>
+          <article class="card skill-card reveal" data-delay="240">
+            <h3 class="card__title">Santé &amp; transversal</h3>
+            <ul class="chips">
+              <li>Connaissance de l'environnement hospitalier</li><li>Gestion de projet</li>
+              <li>Culture biomédicale</li><li>Communication</li><li>Esprit d'analyse</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARCOURS ============ -->
+    <section class="section" id="parcours" aria-labelledby="t-parcours">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker reveal">03 — Parcours</p>
+          <h2 class="section-title reveal" id="t-parcours" data-delay="100">Formation <span class="accent">&amp; stages</span></h2>
+        </header>
+
+        <div class="grid grid--2 grid--top">
+          <div>
+            <h3 class="subhead reveal">Formation</h3>
+            <ol class="timeline reveal">
+              <li class="tl-item">
+                <p class="tl-date">[2025/2026 - En cours]</p>
+                <h4>Cycle ingénieur en Génie Digital et IA en Santé</h4>
+                <p>[UIB(Université International BLEU)] · [Mohammedia. Maroc]</p>
+              </li>
+              <li class="tl-item">
+                <p class="tl-date">[2023 – 2025]</p>
+                <h4>Classes préparatoires intégrées</h4>
+                <p>[UIB] · [Mohammedia. Maroc]</p>
+              </li>
+              <li class="tl-item">
+                <p class="tl-date">[2022/2023]</p>
+                <h4>Baccalauréat sciences physique BIOF</h4>
+                <p>[Lycée Pythagore] · [Mohammedia. Maroc]</p>
+              </li>
+            </ol>
+          </div>
+
+          <div>
+            <h3 class="subhead reveal">Stages &amp; expériences</h3>
+            <ol class="timeline reveal">
+              <li class="tl-item">
+                <p class="tl-date">[2025] · [1 mois]</p>
+                <h4>stage d'observation</h4>
+                <p>[MCI Santé Animale]</p>
+                <ul class="bullets">
+                  <li>Cette expérience m'a offert l'opportunité de me familiariser avec le monde professionnel et de découvrir le fonctionnement d’une entreprise.</li>
+                  <li>Cette expérience m’a permis de comprendre l’organisation du travail, d’observer les différentes activités professionnelles et de développer mes capacités d’adaptation, de communication et de travail en équipe.</li>
+                  <li>Ce stage a constitué une première immersion enrichissante dans le monde du travail.</li>
+                </ul>
+              </li>
+              <li class="tl-item">
+                <p class="tl-date">[2026] · [1 mois]</p>
+                <h4>stage d'observation</h4>
+                <p>[Akdital Mohammedia]</p>
+                <ul class="bullets">
+                  <li>Cette expérience m’a permis de découvrir le fonctionnement d’un établissement de santé, d’explorer les différents services médicaux et techniques, notamment la radiologie, le laboratoire, la réanimation et le bloc opératoire</li>
+                  <li>J’ai également pu observer l’utilisation des équipements biomédicaux et assister au déroulement d’une intervention chirurgicale.</li>
+                  <li>Ce stage m’a permis d’enrichir mes connaissances,de mieux comprendre le rôle des technologies dans le domaine médical et de renforcer mon intérêt pourle domaine de la digitalisation en santé.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS ============ -->
+    <section class="section section--alt" id="projets" aria-labelledby="t-projets">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker reveal">04 — Projets</p>
+          <h2 class="section-title reveal" id="t-projets" data-delay="100">Mes <span class="accent">projets</span></h2>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filtrer les projets">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Tous</button>
+        </div>
+
+        <div class="grid grid--3" id="projects">
+          <article class="project tilt reveal" data-category="ia" data-delay="0">
+            <span class="project__num">01</span>
+            <h3 class="card__title">Projet de groupe :"Main Robotique"</h3>
+            <p>Conception d'une main robotique dans le cadre d'un projet académique</p>
+            <ul class="chips chips--small"><li>Python</li><li>Arduino</li></ul>
+          </article>
+          <article class="project tilt reveal" data-category="web" data-delay="120">
+            <span class="project__num">02</span>
+            <h3 class="card__title">Reconstruction 3D et visualisation multiplanaire (MPR) d'une IRM cérébrale</h3>     
+            <p>Visualisation orthogonale synchronisée (axiale, coronale, sagittale), rééchantillonnage isotrope, rendu volumique avec édition de la fonction de transfert, extraction d'isosurfaces (peau, cerveau), plans de coupe interactifs ; comparaison rendu volumique / rendu surfacique.</p>
+            <ul class="chips chips--small"><li>Python</li><li>Mevislab</li></ul>
+          </article>
+          <article class="project tilt reveal" data-category="sante ia" data-delay="240">
+            <span class="project__num">03</span>
+            <h3 class="card__title">GMAO biomédicale</h3>
+            <p>Concevoir une application GMAO biomédicale pour gérer les équipements, les pannes, les interventions, les pièces de rechange et la maintenance préventive, avec un historique complet.</p>
+            <ul class="chips chips--small"><li>SQL</li><li>HTML</li><li>PHP</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EN PLUS ============ -->
+    <section class="section" id="plus" aria-labelledby="t-plus">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker reveal">05 — En plus</p>
+          <h2 class="section-title reveal" id="t-plus" data-delay="100">Certifications, <span class="accent">langues</span> &amp; intérêts</h2>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card reveal" data-delay="0">
+            <h3 class="card__title">Certifications</h3>
+            <ul class="bullets">
+              <li>Certification de Participation à l’organisation de la 13 ème édition de la course internationale de 10 km de Casablanca · [2024]</li>
+              <li>Certificate of Achievement in Python Coding Interview Prep · [2026]</li>
+            </ul>
+          </article>
+          <article class="card reveal" data-delay="120">
+            <h3 class="card__title">Langues</h3>
+            <ul class="bullets">
+              <li>Arabe · [maternelle]</li>
+              <li>Français · [Maîtrise]</li>
+              <li>Anglais · [Intermédiaire]</li>
+            </ul>
+          </article>
+          <article class="card reveal" data-delay="240">
+            <h3 class="card__title">Centres d'intérêt</h3>
+            <ul class="bullets">
+              <li>développement personnel</li>
+              <li>Photographie et design</li>
+              <li>Voyages et découverte culturelle</li>
+              <li>Bénévolat et engagement associatif</li>
+              <li>Engagement associatif et citoyen</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--alt" id="contact" aria-labelledby="t-contact">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker reveal">06 — Contact</p>
+          <h2 class="section-title reveal" id="t-contact" data-delay="100">Travaillons <span class="accent">ensemble</span></h2>
+        </header>
+
+        <div class="grid grid--2 grid--top">
+          <ul class="contact-list reveal">
+            <li>
+              <span class="contact-list__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+              <a href="mailto:votre.email@exemple.com">iguerraj.meriam@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-list__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span>
+              <a href="https://www.linkedin.com/in/iguerraj-meriam-717220399?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">linkedin.com/in/votre-profil</a>
+            </li>
+            <li>
+              <span class="contact-list__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.2a2.8 2.8 0 0 0-.8-2.2c2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.7 11.7 0 0 0-6 0C6.5 2.6 5.5 3 5.5 3a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.4c0 4.6 2.8 5.7 5.5 6a2.8 2.8 0 0 0-.8 2.2V21"/></svg></span>
+              <a href="https://github.com/votre-profil" target="_blank" rel="noopener noreferrer">github.com/votre-profil</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> IGUERRAJ Meriam · Expert Junior en Génie Digital et IA en Santé</p>
+      <a href="#accueil">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Retour en haut de la page">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+</body>
+</html>
