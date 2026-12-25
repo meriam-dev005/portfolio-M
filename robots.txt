@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://meriam-dev005.github.io/portfolio-M/sitemap.xml
